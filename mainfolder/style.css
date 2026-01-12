@@ -1,0 +1,182 @@
+body {
+      height: 100vh;
+      background-image: url("https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/f562aaf4-5dbb-4603-a32b-6ef6c2230136/dh0w8qv-9d8ee6b2-b41a-4681-ab9b-8a227560dc75.jpg/v1/fill/w_1280,h_720,q_75,strp/the_netflix_login_background__canada__2024___by_logofeveryt_dh0w8qv-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NzIwIiwicGF0aCI6Ii9mL2Y1NjJhYWY0LTVkYmItNDYwMy1hMzJiLTZlZjZjMjIzMDEzNi9kaDB3OHF2LTlkOGVlNmIyLWI0MWEtNDY4MS1hYjliLThhMjI3NTYwZGM3NS5qcGciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.FScrpAAFnKqBVKwe2syeiOww6mfH6avq-DRHZ_uFVNw");
+      background-size: cover;
+      font-family: Arial, Helvetica, sans-serif;
+      min-height: 100vh;
+      color: white;
+      margin: 0;
+      padding: 0;
+    }
+
+    .overlay {
+      position: fixed;
+      width: 100vw;
+      height: 100vh;
+      background: rgba(0, 0, 0, 0.75);
+    }
+
+    header {
+      height: 3vh;
+      position: relative;
+      padding: 32px 56px 0 56px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      height: 12vh;
+      width: auto;
+    }
+
+    .header-buttons {
+      display: flex;
+      align-items: center;
+      height: 0vh;
+      gap: 8px;
+    }
+
+    .lang-btn {
+      background: rgba(25, 25, 25, 0.9);
+      color: white;
+      border-radius: 4px;
+      border: 1px solid #888;
+      height: 32px;
+      min-width: 82px;
+      font-size: 16px;
+      cursor: pointer;
+      padding: 0 12px;
+      margin-right: 8px;
+    }
+
+    .sign-in-btn {
+      background: red;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      font-weight: bold;
+      height: 32px;
+      min-width: 76px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.13s;
+    }
+
+    .center-main {
+      z-index: 2;
+      position: relative;
+      min-height: 74vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .main-title {
+      font-size: 3.5rem;
+      font-weight: bolder;
+      margin: 0 0 18px 0;
+      letter-spacing: -1px;
+      line-height: 1.1;
+
+    }
+
+    .sub-title {
+      font-size: 1.1rem;
+      margin-bottom: 25px;
+      font-weight: 500;
+    }
+
+    .desc {
+      font-size: 1.em;
+      margin-bottom: 10px;
+      color: #fff;
+      font-weight: 400;
+    }
+
+    .cta-form {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      width: 100%;
+      max-width: 640px;
+      margin: 0 auto 32px auto;
+    }
+
+    .input-email {
+      flex: 1 1 auto;
+      min-width: 0;
+      font-size: 1.15rem;
+      padding: 18px 16px;
+      border: .1px solid white;
+      border-radius: 5px 5px 5px 5px;
+      outline: none;
+      max-width: 360px;
+      margin-right: -5px;
+      background-color: rgba(0, 0, 0, 0.3);
+    }
+
+    .get-started-btn {
+      font-size: 1.45rem;
+      background: red;
+      color: white;
+      border: none;
+      padding: 16px 32px;
+      margin-left: 0;
+      border-radius: 5px 5px 5px 5px;
+      font-weight: bold;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    footer {
+      background: #141414;
+      color: #757575;
+      padding: 40px 20px 16px 20px;
+      border-top: 1px solid #333;
+      position: relative;
+      z-index: 10;
+    }
+
+    .footer-main {
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .footer-top {
+      margin-bottom: 20px;
+    }
+
+    .footer-links {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 20px;
+      margin-bottom: 20px;
+    }
+
+    .footer-links ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .footer-links a {
+      display: block;
+      color: #757575;
+      font-size: 14px;
+      margin-bottom: 10px;
+      text-decoration: none;
+    }
+
+    .footer-lang select {
+      background: #000;
+      border: 1px solid #333;
+      color: #fff;
+      padding: 6px 10px;
+      border-radius: 2px;
+    }
